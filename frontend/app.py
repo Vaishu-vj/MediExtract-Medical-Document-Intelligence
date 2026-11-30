@@ -376,6 +376,8 @@ elif page == "Document Extraction":
                         data=data,
                         timeout=180
                     )
+                    st.write("Status Code:", response.status_code)
+                    st.write("API Response:", response.text)
 
                     response.raise_for_status()
 
