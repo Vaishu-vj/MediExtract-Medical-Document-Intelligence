@@ -16,7 +16,10 @@ from PIL import Image
 
 
 def extract(file_path, file_format):
-    pytesseract.pytesseract.tesseract_cmd = os.getenv("TESSERACT_CMD", r"C:\Program Files\Tesseract-OCR\tesseract.exe")
+    if os.name == "nt":
+        pytesseract.pytesseract.tesseract_cmd = (
+            r"C:\Program Files\Tesseract-OCR\tesseract.exe"
+        )
     pages=convert_from_path(file_path, poppler_path=POPPLER_PATH)
 
     document_text=''
