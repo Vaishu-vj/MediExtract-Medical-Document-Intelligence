@@ -4,7 +4,7 @@ MediExtract is a Python-based medical document extraction application that uses 
 
 The application provides a simple interface for uploading medical documents, selecting an extraction type, reviewing extracted information, editing the results, and downloading the extracted data as JSON.
 
-###Features
+### Features
 
 - Patient Details Extraction: Extracts patient information such as name, phone number, medical problems, and hepatitis B vaccination details.
 - Prescription Extraction: Extracts patient name, address, medicines, directions, and refill information.
@@ -13,7 +13,7 @@ The application provides a simple interface for uploading medical documents, sel
 - JSON Download: Download the extracted or corrected information in JSON format.
 - Interactive Dashboard: Provides a simple interface for accessing the document extraction functionality.
 
-###Technologies Used
+### Technologies Used
 
 Technology| Purpose
 Python| Core programming language
@@ -25,7 +25,7 @@ OpenCV| Image preprocessing
 PyTesseract| Python integration for Tesseract
 pdf2image| PDF page conversion
 
-###Project Structure
+### Project Structure
 
 medical-project/
 │
@@ -70,7 +70,7 @@ medical-project/
 
 ![Prescription Extraction](./screenshots/prescription_extraction.png)
 
-###Installation and Setup
+### Installation and Setup
 
 1. Clone the Repository
 
@@ -115,7 +115,7 @@ POPPLER_PATH = r"YOUR_POPPLER_LIBRARY_BIN_PATH"
 
 The paths in the original source code are specific to the developer's Windows environment. Update them before running the application.
 
-###Running the Application
+### Running the Application
 
 1. Start the FastAPI Backend
 
@@ -139,7 +139,7 @@ streamlit run frontend/app.py
 
 The application will open in your browser.
 
-###How It Works
+### How It Works
 
 1. Upload a medical PDF document.
 2. Select the extraction type: Patient Details or Prescription.
@@ -151,13 +151,13 @@ The application will open in your browser.
 8. The frontend displays the structured results for review and editing.
 9. Download the final information as a JSON file.
 
-###Project Scope
+### Project Scope
 
 MediExtract is an academic MVP/prototype developed to demonstrate medical document text extraction using OCR and Python-based backend technologies.
 
 The current implementation has been tested with sample patient details and prescription documents. Extraction accuracy may vary depending on document layout, image quality, and text formatting.
 
-###Future Improvements
+### Future Improvements
 
 - Support for additional medical document formats and layouts.
 - Improved OCR accuracy and document preprocessing.
