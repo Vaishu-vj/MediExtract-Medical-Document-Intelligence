@@ -6,7 +6,10 @@ import util
 from parser_prescription import PrescriptionParser
 from parser_patient_details import PatientDetailsParser
 
-POPPLER_PATH=os.getenv("POPPLER_PATH", r"C:\poppler-26.09.0\library\bin")
+if os.name == "nt":
+    POPPLER_PATH = r"C:\poppler-26.09.0\library\bin"
+else:
+    POPPLER_PATH = None
 
 
 from PIL import Image
