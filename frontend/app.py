@@ -13,7 +13,7 @@ st.set_page_config(
     initial_sidebar_state="expanded"
 )
 
-API_URL = "http://127.0.0.1:8000/extract_from_doc"
+API_URL = "https://mediextract-docker.onrender.com/extract_from_doc"
 
 
 # --------------------------------------------------
