@@ -1,4 +1,4 @@
-**MediExtract | Medical Document Intelligence**
+### MediExtract | Medical Document Intelligence ###
 
 MediExtract is a Python-based medical document extraction application that uses Optical Character Recognition (OCR) to extract structured information from medical PDF documents.
 
@@ -60,15 +60,15 @@ Application Screenshots
 
 ### Dashboard
 
-! [MediExtract Dashboard] (screenshots/dashboard.png)
+![MediExtract Dashboard] (Screenshots/dashboard(2).png)
 
 ### Document Extraction
 
- ! [Document Extraction] (screenshots/document_extraction.png)
+ ![Document Extraction] (Screenshots/document_extraction.png)
 
 ### Prescription Extraction
 
-! [Prescription Extraction] (screenshots/prescription_extraction.png)
+![Prescription Extraction] (Screenshots/prescription_extraction.png)
 
 Installation and Setup
 
