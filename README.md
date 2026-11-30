@@ -60,15 +60,15 @@ Application Screenshots
 
 ### Dashboard
 
-![MediExtract Dashboard] (screenshots/dashboard.png)
+! [MediExtract Dashboard] (screenshots/dashboard.png)
 
 ### Document Extraction
 
-![Document Extraction] (screenshots/document_extraction.png)
+ ! [Document Extraction] (screenshots/document_extraction.png)
 
 ### Prescription Extraction
 
-![Prescription Extraction] (screenshots/prescription_extraction.png)
+! [Prescription Extraction] (screenshots/prescription_extraction.png)
 
 Installation and Setup
 
