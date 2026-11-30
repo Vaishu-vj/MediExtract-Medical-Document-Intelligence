@@ -1,18 +1,19 @@
 
 from pdf2image import convert_from_path
 import pytesseract
+import os
 import util
 from parser_prescription import PrescriptionParser
 from parser_patient_details import PatientDetailsParser
 
-POPPLER_PATH=r"C:\poppler-26.09.0\library\bin"
+POPPLER_PATH=os.getenv("POPPLER_PATH", r"C:\poppler-26.09.0\library\bin")
 
 
 from PIL import Image
 
 
 def extract(file_path, file_format):
-    pytesseract.pytesseract.tesseract_cmd = r"C:\Program Files\Tesseract-OCR\tesseract.exe"
+    pytesseract.pytesseract.tesseract_cmd = os.getenv("TESSERACT_CMD", r"C:\Program Files\Tesseract-OCR\tesseract.exe")
     pages=convert_from_path(file_path, poppler_path=POPPLER_PATH)
 
     document_text=''
